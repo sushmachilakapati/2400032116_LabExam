@@ -1,0 +1,21 @@
+.welcome-card {
+  background-color: #e6f7ff;
+  border: 2px solid #1890ff;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 10px auto;
+  width: 250px;
+  text-align: center;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.welcome-card h2 {
+  color: #0050b3;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
